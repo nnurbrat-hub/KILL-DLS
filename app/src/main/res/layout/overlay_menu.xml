@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="260dp"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/overlay_bg"
+    android:padding="8dp">
+
+    <TextView
+        android:id="@+id/overlayHeader"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="10dp"
+        android:text="Настройки"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:id="@+id/infoText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="10dp"
+        android:paddingBottom="6dp"
+        android:text="Frames: — | Ping: — | Bat: —"
+        android:textColor="#AAAAAA"
+        android:textSize="12sp"/>
+
+    <Button
+        android:id="@+id/btnPotatoOn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Картошка ON"/>
+
+    <Button
+        android:id="@+id/btnPotatoOff"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Картошка OFF"/>
+
+    <Button
+        android:id="@+id/btnVisuals"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Визуалы"/>
+
+    <Button
+        android:id="@+id/btnStealth"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Стелс"/>
+
+    <Button
+        android:id="@+id/btnReset"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Сброс"/>
+</LinearLayout>
