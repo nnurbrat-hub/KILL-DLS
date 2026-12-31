@@ -1,0 +1,4 @@
+-keep class rikka.shizuku.** { *; }
+-keep class moe.shizuku.** { *; }
+-keep class com.example.overlaystandoff.OverlayService { *; }
+-keep class com.example.overlaystandoff.ShizukuProvider { *; }
